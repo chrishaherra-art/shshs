@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!DOCTYPE html>
+<html>
+<head>
+    <title>Love Score</title>
+
+    <style>
+        body {
+            background-color: #e3ffe1;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+           
+        }
+
+        h1 {
+            font-size: 50px;
+            color: #2e7d32;
+        }
+
+        input {
+            font-size: 30px;
+            padding: 10px;
+            margin: 10px;
+            width: 240px;
+            border: 3px solid #2e7d32;
+            border-radius: 5px;
+        }
+
+        button {
+            font-size: 50px;
+            padding: 8px 25px;
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result {
+            font-size: 50px;
+            margin-top: 40px;
+            color: #37743b;
+        } 
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Love Score Calculator</h1>
+
+        <input type="text" id="name1" placeholder="Female Name"><br>
+        <input type="text" id="name2" placeholder="Male Name"><br>
+ <div class="container">
+
+        <button onclick="calculateLove()">calculate</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function calculateLove() {
+            var name1 = document.getElementById("name1").value;
+            var name2 = document.getElementById("name2").value;
+
+            if(!name1 ||!name2){
+            result.Textcontent = "both names are required";
+            result.classList.add("show");
+            return;
+            }
+            var score = Math.floor(Math.random() *100 ) +  1;
+            document.getElementById("result").innerHTML =
+                "Love score between " + name1 + " and " + name2 + " is " + score + "%";
+        }
+    </script>
+
+</body>
+</html>
